@@ -53,13 +53,13 @@ Need to add permission to read contacts in manifest.
 * Lookup key
 * Is favorite
 
-Easiest way to get all data by one time:
+Easiest way to get all contacts at once:
 ```
  new ContactsGetterBuilder(ctx)
      .allFields()
      .buildList();
 ```
-Filter by contacts only with numbers
+Get contacts only with numbers
 ```
  new ContactsGetterBuilder(ctx)
      .onlyWithPhones()
