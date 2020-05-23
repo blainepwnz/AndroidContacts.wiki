@@ -1,1 +1,1 @@
-[Quick Start]()
+[Quick Start](https://github.com/blainepwnz/AndroidContacts/wiki/Quick-start)
